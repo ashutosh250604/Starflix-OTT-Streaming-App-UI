@@ -17,7 +17,7 @@ Community File: https://www.figma.com/community/file/1275141175617577967/starfli
 ---
 
 ## ⭐ Overview
-Starflix is a concept OTT streaming UI focused on clean design, easy navigation, and modern layout structure.
+Starflix is a concept OTT streaming UI focused on clean design, easy navigation, & modern layout structure.
 Inspired by Netflix and Disney+ Hotstar.
 
 ---
